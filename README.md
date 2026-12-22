@@ -1,4 +1,4 @@
-# U.S. police jurisdiction boundaries by FBI agency code (DRAFT)
+# U.S. police jurisdiction boundaries by FBI agency code
 
 To connect Flock Safety camera locations to crime statistics for our story [Flock cameras are everywhere. See where they’re concentrated the most](), we needed to know which police department patrols each location. No government agency publishes a national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis and we wanted to share this data with others.
 
