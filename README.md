@@ -1,13 +1,13 @@
 # U.S. police jurisdiction boundaries by FBI agency code
 
-To connect Flock Safety camera locations to crime statistics for our story [Flock cameras are everywhere. See where they’re concentrated the most](), we needed to know which police department patrols each location. No government agency publishes a national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis and we wanted to share this data with others.
+To connect Flock Safety camera locations to crime statistics for our story [TK TK]()we needed to know which police department patrols each location. No government agency publishes a national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis, so we wanted to share this data with others.
 
-Using FBI records, supplemented with crime-reporting data compiled by criminologist Jacob Kaplan, we matched every police agency to the city, county or reservation it is named for. Then we assigned every census block in the country to the most local department that polices it. County sheriffs were assigned to the land outside city or town limits. We researched hundreds of special cases manually, such as towns that pay the sheriff to patrol them, regional departments and tribal land. When they existed, we compared official jurisdiction maps with our versions in dozens of the largest cities and in places with the most Flock cameras. We also compared the FBI-reported populations of law enforcement jurisdictions with our reassembled census block populations to check accuracy. 
+Using FBI records, supplemented with crime-reporting data compiled by criminologist Jacob Kaplan, we matched every police agency to the city, county or reservation it is named for. Then we assigned every census block in the country to the most local department that polices it. County sheriffs were assigned to the land outside city or town limits. We researched hundreds of special cases manually, such as towns that pay the sheriff to patrol them, regional departments and tribal land. When they existed, we compared official jurisdiction maps with our versions in dozens of the largest cities and in places with the most Flock cameras. We also compared the FBI-reported populations of law enforcement jurisdictions with our reassembled census block populations to check accuracy.
+
 
 ## What this is
 
-A map of which police agency covers every address in the 50 states and D.C.: 14,749
-jurisdictions, one per FBI agency code (ORI), so FBI crime data can be put on a map. No federal agency publishes one. We built it for [Flock cameras are everywhere. See where they’re concentrated the most]() on Flock license-plate cameras. The camera data
+A map of which police agency covers every address in the 50 states and D.C.: 14,749 jurisdictions, one per FBI agency code (ORI), so FBI crime data can be put on a map. No federal agency publishes one. We built it for [TK TK]().  on Flock license-plate cameras. The camera data
 is in a separate repository, [data-flock-cameras](https://github.com/washingtonpost/data-flock-cameras).
 
 **READ MORE ABOUT OUR METHODOLOGY [HERE](https://www.washingtonpost.com/technology/2026/12/22/how-we-measured-scope-impact-flock-cameras/)**
@@ -27,15 +27,15 @@ data/
 
 ## How the boundaries were built
 
-1. **Agencies.** The list of agencies and their codes comes from the FBI's Law Enforcement Employees file, joined to the NIBRS batch header (which agency reports for which) and summary crime files.
-2. **Matching agencies to places.** Each city or town police department is matched by name to the Census incorporated place, or, in states where towns and townships are governments, the county subdivision it is named for. The match is checked against the county and the population. Sheriffs and county police are matched to their county, and state police to their state. Hand-researched fixes, each with a source, override the automatic match.
-3. **One agency per block.** Every 2020 Census block is placed in a piece of January 2026 Census geography (county × county subdivision × place, split by reservation and trust land). Each piece then goes to the most local agency that covers it, in this order: hand override, the place's own  department, tribal police (outside Public Law 280 states and Oklahoma), the town or township's own department, county police (where a county has its own police department), otherwise the sheriff, and last the state police. Sheriffs end up with the unincorporated rest of the county.
-4. **Reporting units.** When the FBI says another agency reports a department's crime (for example an inactive town department now covered by the sheriff), its land goes to that agency, so each shape matches the FBI's crime numbers. Cities that contract with a sheriff keep their own shape, with the sheriff recorded in `operated_by_ori`.
-5. **Shapes.** Blocks are dissolved into one shape per agency. Shapes are trimmed only at the coast: ocean, bays, sounds and the Great Lakes are removed (Census TIGER water that lies outside the Census 1:500,000 state land outline). Rivers and inland lakes stay inside the shapes. Uninhabited water-separated slivers are dropped.
+1. **Agencies**. The list of agencies and their codes comes from the FBI's Law Enforcement Employees file, joined to the NIBRS batch header (which agency reports for which) and summary crime files.
+2. **Matching agencies to places**. Each city or town police department is matched by name to the Census incorporated place, or, in states where towns and townships are governments, the county subdivision it is named for. The match is checked against the county and the population. Sheriffs and county police are matched to their county, and state police to their state. Hand-researched fixes, each with a source, override the automatic match.
+3. **One agency per block.** Every 2020 Census block is placed in a piece of January 2026 Census geography (county × county subdivision × place, split by reservation and trust land). Each piece then goes to the most local agency that covers it, in this order: hand override, the place's own department, tribal police (outside Public Law 280 states and Oklahoma), the town or township's own department, county police (where a county has its own police department), otherwise the sheriff, and last the state police. Sheriffs end up with the unincorporated rest of the county.
+4. **Reporting units**. When the FBI says another agency reports a department's crime (for example an inactive town department now covered by the sheriff), its land goes to that agency, so each shape matches the FBI's crime numbers. Cities that contract with a sheriff keep their own shape, with the sheriff recorded in operated_by_ori.
+5. **Shapes**. Blocks are dissolved into one shape per agency. Shapes are trimmed only at the coast: ocean, bays, sounds and the Great Lakes are removed (Census TIGER water that lies outside the Census 1:500,000 state land outline). Rivers and inland lakes stay inside the shapes. Uninhabited water-separated slivers are dropped.
 
 The shapes cover all 331,449,281 people counted in the 2020 Census in the 50 states and D.C.
+We compared 101 of the boundaries, including the 50 jurisdictions with the most Flock cameras, with official city, county or state maps where they existed.
 
-We compared 101 of the boundaries, including the 50 with the most cameras, with official city, county or state maps where they existed, and most matched. 
 
 ## Data dictionary
 
