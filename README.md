@@ -1,19 +1,29 @@
 # U.S. police jurisdiction boundaries by FBI agency code
 
 To connect Flock Safety camera locations to crime statistics for our story [We mapped all the Flock cameras across America. See the ones near you.
-](https://wapo.st/4B6RPY4), we needed to know which police department patrols each location. No government agency publishes a national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis, so we wanted to share this data with others.
+](https://wapo.st/4B6RPY4), we needed to know which police department patrols each location. We found no national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis, so we wanted to share this data with others.
+
 Using FBI records, supplemented with crime-reporting data compiled by criminologist Jacob Kaplan, we matched every police agency to the city, county or reservation it is named for. Then we assigned every census block in the country to the most local department that polices it. County sheriffs were assigned to the land outside city or town limits. We researched hundreds of special cases manually, such as towns that pay the sheriff to patrol them, regional departments and tribal land. When they existed, we compared official jurisdiction maps with our versions in dozens of the largest cities and in places with the most Flock cameras. We also compared the FBI-reported populations of law enforcement jurisdictions with our reassembled census block populations to check accuracy.
 
 
 ## What this is
 
-![washington post jurisdictional map explorer app](explorer.png)
+This repository maps the primary local police agency for every part of the 50 states and D.C. It covers 14,749 jurisdictions, one for each FBI agency code, or ORI (Originating Agency Identifier), so that FBI crime data can be mapped. The boundaries are estimates built from Census and FBI data. We found no federal agency that publishes a national map like it.
 
-A map of which police agency covers every address in the 50 states and D.C.: 14,749 jurisdictions, one per FBI agency code (ORI), so FBI crime data can be put on a map. No federal agency publishes one. We built it for [We mapped all the Flock cameras across America. See the ones near you.
-](https://wapo.st/4B6RPY4).  on Flock license-plate cameras. The camera data
-is in a separate repository, [data-flock-cameras](https://github.com/washingtonpost/data-flock-cameras).
+Think of it as a relationship file that connects places to the ORIs used in FBI crime statistics. We built it for the Washington Post story "[We mapped all the Flock cameras across America. See the ones near you.](https://wapo.st/4B6RPY4)" The camera data is in a separate repository, [data-flock-cameras](https://github.com/washingtonpost/data-flock-cameras).
 
 **READ MORE ABOUT OUR METHODOLOGY [HERE](https://wapo.st/4ABQd7L)**
+
+
+## Explore the map
+
+![washington post jurisdictional map explorer app](explorer.png)
+
+
+`explorer/` is a small R Shiny app for browsing the boundaries. From the repository's top folder,
+run `install.packages(c("shiny", "leaflet", "sf", "DT"))` once, then `shiny::runApp("explorer")`.
+Pick a state or county, search for an agency, click a shape for its details and download the table.
+It uses only the files in this repository.
 
 
 ## What's here
@@ -32,13 +42,6 @@ data/
 
 explorer/                                    interactive map: shiny::runApp("explorer")
 ```
-
-## Explore the map
-
-`explorer/` is a small R Shiny app for browsing the boundaries. From the repository's top folder,
-run `install.packages(c("shiny", "leaflet", "sf", "DT"))` once, then `shiny::runApp("explorer")`.
-Pick a state or county, search for an agency, click a shape for its details and download the table.
-It uses only the files in this repository.
 
 ## How the boundaries were built
 
