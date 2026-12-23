@@ -1,7 +1,7 @@
 # U.S. police jurisdiction boundaries by FBI agency code
 
 To connect Flock Safety camera locations to crime statistics for our story [We mapped all the Flock cameras across America. See the ones near you.
-](https://wapo.st/4B6RPY4https://wapo.st/4B6RPY4), we needed to know which police department patrols each location. No government agency publishes a national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis, so we wanted to share this data with others.
+](https://wapo.st/4B6RPY4), we needed to know which police department patrols each location. No government agency publishes a national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis, so we wanted to share this data with others.
 Using FBI records, supplemented with crime-reporting data compiled by criminologist Jacob Kaplan, we matched every police agency to the city, county or reservation it is named for. Then we assigned every census block in the country to the most local department that polices it. County sheriffs were assigned to the land outside city or town limits. We researched hundreds of special cases manually, such as towns that pay the sheriff to patrol them, regional departments and tribal land. When they existed, we compared official jurisdiction maps with our versions in dozens of the largest cities and in places with the most Flock cameras. We also compared the FBI-reported populations of law enforcement jurisdictions with our reassembled census block populations to check accuracy.
 
 
@@ -10,7 +10,7 @@ Using FBI records, supplemented with crime-reporting data compiled by criminolog
 ![jurisdictional map of South Florida](southflorida.png)
 
 A map of which police agency covers every address in the 50 states and D.C.: 14,749 jurisdictions, one per FBI agency code (ORI), so FBI crime data can be put on a map. No federal agency publishes one. We built it for [We mapped all the Flock cameras across America. See the ones near you.
-](https://wapo.st/4B6RPY4https://wapo.st/4B6RPY4).  on Flock license-plate cameras. The camera data
+](https://wapo.st/4B6RPY4).  on Flock license-plate cameras. The camera data
 is in a separate repository, [data-flock-cameras](https://github.com/washingtonpost/data-flock-cameras).
 
 **READ MORE ABOUT OUR METHODOLOGY [HERE](https://wapo.st/4ABQd7L)**
