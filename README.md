@@ -6,7 +6,7 @@ Using FBI records, supplemented with crime-reporting data compiled by criminolog
 
 ## What this is
 
-![jurisdictional map of South Florida](south_florida.png)
+![jurisdictional map of South Florida](southflorida.png)
 
 A map of which police agency covers every address in the 50 states and D.C.: 14,749 jurisdictions, one per FBI agency code (ORI), so FBI crime data can be put on a map. No federal agency publishes one. We built it for [TK TK]().  on Flock license-plate cameras. The camera data
 is in a separate repository, [data-flock-cameras](https://github.com/washingtonpost/data-flock-cameras).
