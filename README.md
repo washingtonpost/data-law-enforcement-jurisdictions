@@ -25,8 +25,20 @@ data/
   jurisdictions_lookup.csv          one row per jurisdiction: ORI, name, type, operator, main Census GEOID, how it was built 
   ori_geoid_crosswalk.csv           ORI to Census places, county subdivisions and counties, with population shares 
   jurisdictions_simplified.gpkg     all jurisdictions, simplified to about 300 m, for national maps 
-  by_state/jurisdictions_XX.gpkg    full-resolution boundaries, one GeoPackage per state
+  jurisdictions_simplified.geojson   the simplified national file as GeoJSON
+
+  by_state/gpkg/jurisdictions_XX.gpkg    full-resolution boundaries, one GeoPackage per state
+  by_state/geojson/jurisdictions_XX.geojson  the state files as GeoJSON (WGS84, 6 decimals)
+
+explorer/                                    interactive map: shiny::runApp("explorer")
 ```
+
+## Explore the map
+
+`explorer/` is a small R Shiny app for browsing the boundaries. From the repository's top folder,
+run `install.packages(c("shiny", "leaflet", "sf", "DT"))` once, then `shiny::runApp("explorer")`.
+Pick a state or county, search for an agency, click a shape for its details and download the table.
+It uses only the files in this repository.
 
 ## How the boundaries were built
 
