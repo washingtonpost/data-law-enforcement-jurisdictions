@@ -3,7 +3,7 @@
 To connect Flock Safety camera locations to crime statistics for our story [We mapped all the Flock cameras across America. See the ones near you
 ](https://wapo.st/4B6RPY4), we needed to know which police department patrols each location. We found no national map of police jurisdictions, so we built one. This will have many applications beyond what we used for our initial analysis, so we wanted to share this data with others.
 
-Using FBI records, supplemented with crime-reporting data, we matched every police agency to the city, county or reservation it is named for. Then we assigned every census block in the country to the most local department that polices it. County sheriffs were assigned to the land outside city or town limits. We researched hundreds of special cases manually, such as towns that pay the sheriff to patrol them, regional departments and tribal land. When they existed, we compared official jurisdiction maps with our versions in dozens of the largest cities and in places with the most Flock cameras. We also compared the FBI-reported populations of law enforcement jurisdictions with our reassembled census block populations to check accuracy.
+Using FBI records, supplemented with crime-reporting data, we matched every police agency to the city, county or reservation it is named for. Then we assigned every census block in the country to the most local department that polices it. County sheriffs were assigned to the land outside city or town limits. We researched hundreds of special cases manually, such as towns that pay the sheriff to patrol them, regional departments and tribal land. When they existed, we compared official jurisdiction maps with our versions in dozens of the largest cities and in places with the most Flock cameras. We also compared the FBI-reported populations of law enforcement jurisdictions with our reassembled census block populations to check accuracy. These boundaries are our best estimates based on available records, not official or legal boundaries, and they may change as cities annex land, departments open or close, and policing contracts begin or end. They reflect the data available as of December 2026.
 
 
 ## What this is
@@ -121,7 +121,7 @@ CC BY 4.0.
 - Boundaries show the agency responsible for each block, not every agency with authority there. State police, university, transit and federal agencies, and tribal police in Public Law 280 states all can overlap these areas.
 - Annexations after January 2026 are not reflected. Population is the 2020 count.
 - County police versus sheriff: where a county has an active county police department, it takes the unincorporated land, and the sheriff gets none.
-
+- These boundaries are our best estimates based on available records, not official or legal boundaries, and they may change as cities annex land, departments open or close, and policing contracts begin or end. 
 
 ## Contact 
 
