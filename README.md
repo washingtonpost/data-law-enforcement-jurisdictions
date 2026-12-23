@@ -13,7 +13,7 @@ A map of which police agency covers every address in the 50 states and D.C.: 14,
 ](https://wapo.st/4B6RPY4https://wapo.st/4B6RPY4).  on Flock license-plate cameras. The camera data
 is in a separate repository, [data-flock-cameras](https://github.com/washingtonpost/data-flock-cameras).
 
-**READ MORE ABOUT OUR METHODOLOGY [HERE](https://www.washingtonpost.com/technology/2026/12/22/how-we-measured-scope-impact-flock-cameras/)**
+**READ MORE ABOUT OUR METHODOLOGY [HERE](https://wapo.st/4ABQd7L)**
 
 
 ## What's here
